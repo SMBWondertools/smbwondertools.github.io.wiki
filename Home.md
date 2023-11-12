@@ -1,0 +1,1 @@
+Welcome to the Super Mario Bros. Wonder Modding Wiki!
