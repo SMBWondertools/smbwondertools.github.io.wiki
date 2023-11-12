@@ -1,3 +1,9 @@
+Mini Flower
+
+![Mini Flower](https://github.com/SMBWondertools/smbwondertools.github.io/blob/main/wiki/icon/ObjectMiniFlowerInAir.png)
+
+Activates things when activated.
+
 # Dynamic Properties
 
 * AccelLengthType: (string) ???
