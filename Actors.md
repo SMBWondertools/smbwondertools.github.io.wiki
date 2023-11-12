@@ -8,3 +8,5 @@ A list of all actors in the game and what they do.
 * [ObjectTalkingFlower](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower)
 * [ObjectTalkingFlowerS](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlowerS)
 * [ObjectMiniFlowerInAir](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectMiniFlowerInAir)
+## Enemies
+* [EnemyKuribo](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/EnemyKuribo)
