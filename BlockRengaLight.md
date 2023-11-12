@@ -4,4 +4,5 @@ Light Brick Block
 
 Breaks when hit while the player is big or has a power-up.
 
+# Dynamic Properties
 This actor has no dynamic properties.
