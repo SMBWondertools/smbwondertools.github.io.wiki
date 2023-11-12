@@ -1,1 +1,1 @@
-![Talking Flower](https://www.mariowiki.com/File:ArtworkTalkingflowerSMBW.png)
+![Talking Flower](https://www.mariowiki.com/images/d/d0/ArtworkTalkingflowerSMBW.png)
