@@ -5,7 +5,7 @@ Talking Flower
 
 # Dynamic Values
 * AfterReactionEmotion: (number) ???
-* ColorIdx: (number) Color of the flower. Yellow = -1
+* ColorIdx: (number) Color of the flower. Yellow = -1, 0
 * DefaultEmotion: (number) ???
 * IsOnGravity: (true/false) Whether or not the flower is affected by gravity
 * MessageList: (string) The message list the flower uses
