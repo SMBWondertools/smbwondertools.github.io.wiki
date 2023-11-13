@@ -1,5 +1,3 @@
-# Item Names
-
 * EnemyIronBall_Single
 * ItemContinueStar_All
 * ItemDrillSuit_All
