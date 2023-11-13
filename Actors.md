@@ -4,6 +4,7 @@ A list of all actors in the game and what they do.
 * [BlockHatena: ? Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockHatena)
 * [BlockRengaLight: Light Brick Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockRengaLight)
 * [BlockRengaItem: Brick Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockRengaItem)
+* [ObjectBlockSurpriseYellow: Hidden ! Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectBlockSurpriseYellow)
 ## Objects
 * [ObjectTalkingFlower: Talking Flower](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower)
 * [ObjectTalkingFlowerS: Talking Flower (Sky)](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlowerS)
