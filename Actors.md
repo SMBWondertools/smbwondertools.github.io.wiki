@@ -2,6 +2,7 @@ A list of all actors in the game and what they do.
 
 ## Blocks
 * [BlockHatena: ? Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockHatena)
+* [BlockClarity: Hidden ? Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockClarity)
 * [BlockRengaLight: Light Brick Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockRengaLight)
 * [BlockRengaItem: Brick Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockRengaItem)
 * [ObjectBlockSurpriseYellow: Hidden ! Block](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectBlockSurpriseYellow)
