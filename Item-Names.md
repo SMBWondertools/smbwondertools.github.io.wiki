@@ -8,6 +8,7 @@
 * ItemMushroomOrElephantSuit_All
 * ItemMushroomOrFireFlower_All
 * ItemMushroom_All
+* ItemOneUpMushroom_Single
 * ItemStar_All
 * ObjectCoinYellow_Single
 * ObjectIvyWater_All
