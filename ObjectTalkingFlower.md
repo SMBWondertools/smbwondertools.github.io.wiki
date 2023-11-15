@@ -12,6 +12,7 @@ Talking Flower
 * SlideAnmRefernceSpeed: (number) ???
 
 # Emotions
+* 0 = Idle
 
 # Voicelines
 ## Placement
