@@ -5,11 +5,13 @@ Talking Flower
 
 # Dynamic Values
 * AfterReactionEmotion: (number) ???
-* ColorIdx: (number) ???
+* [ColorIdx](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower#Emotions): (number)
 * DefaultEmotion: (number) ???
 * IsOnGravity: (true/false) Whether or not the flower is affected by gravity
 * MessageList: (string) The message list the flower uses
 * SlideAnmRefernceSpeed: (number) ???
+
+# Emotions
 
 # Voicelines
 ## Placement
