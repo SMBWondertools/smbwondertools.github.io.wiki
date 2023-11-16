@@ -1,6 +1,11 @@
 Invisible Character Block
 
 # Dynamic Properties
-
-* [Uses the same properties as BlockClarity](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockClarity)
-* PlayerCharaType (number) Target character, 0 = Mario
+| Property                    | Type                                                                               | Default | Function         |
+|-----------------------------|------------------------------------------------------------------------------------|---------|------------------|
+| ChildActorSelectName        | [Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/Item-Names) | None    | Item             |
+| ChildCreateAwaFlowerMoveDir | integer                                                                            | 0       | ???              |
+| DirCheckFrame               | integer                                                                            | 3       | ???              |
+| InitItemMoveDir             | integer                                                                            | 0       | ???              |
+| IsNoScatter                 | boolean                                                                            | false   | ???              |
+| PlayerCharaType             | integer                                                                            | 0       | Target Character |
