@@ -4,14 +4,14 @@ Talking Flower
 
 
 # Dynamic Values
-| Property                                                                                                 | Type    | Default | Function |
-|----------------------------------------------------------------------------------------------------------|---------|---------|----------|
-| AfterReactionEmotion                                                                                     | integer | 0       | ???      |
-| [ColorIdx](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower#Emotions) | integer | -1      | ???      |
-| DefaultEmotion                                                                                           | integer | 1       | ???      |
-| IsOnGravity                                                                                              | boolean | false   | ???      |
-| MessageList                                                                                              | string  | TL005   | ???      |
-| SlideAnmReferneceSpeed                                                                                   | float   | 2.6     | ???      |
+| Property                                                                                                       | Type    | Default | Function |
+|----------------------------------------------------------------------------------------------------------------|---------|---------|----------|
+| AfterReactionEmotion                                                                                           | integer | 0       | ???      |
+| ColorIdx                                                                                                       | integer | -1      | ???      |
+| [DefaultEmotion](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower#Emotions) | integer | 1       | ???      |
+| IsOnGravity                                                                                                    | boolean | false   | ???      |
+| MessageList                                                                                                    | string  | TL005   | ???      |
+| SlideAnmReferneceSpeed                                                                                         | float   | 2.6     | ???      |
 
 # Emotions
 * 0 = Idle
