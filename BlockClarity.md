@@ -2,8 +2,10 @@ Hidden ? Block
 
 # Dynamic Properties
 
-* ChildActorSelectName (string) Item
-* ChildCreateAwaFlowerMoveDir (number) ???
-* DirCheckFrame (number) ???
-* InitItemMoveDir (number) ???
-* IsNoScatter (true/false) ???
+|Property                   |Type   |Function|
+|---------------------------|-------|--------|
+|ChildActorSelectName       |string |Item    |
+|ChildCreateAwaFlowerMoveDir|integer|???     |
+|DirCheckFrame              |integer|???     |
+|InitItemMoveDir            |integer|???     |
+|IsNoScatter                |boolean|???     |
