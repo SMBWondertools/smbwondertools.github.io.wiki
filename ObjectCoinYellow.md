@@ -3,18 +3,19 @@ Coin
 ![Coin](https://github.com/SMBWondertools/smbwondertools.github.io/blob/main/wiki/icon/ObjectCoinYellow.png)
 
 # Dynamic Properties
-
-* AccelLengthType: (string) ???
-* Amplitude: (number) ???
-* CameraQuakeDirType: (number) ???
-* CameraVibrationStrength: (number) ???
-* DecelLengthType: (string) ???
-* GravityType: (number) ???
-* HasRailMoveArriveAction: (true/false) ???
-* HasRailMovePreMoveAction: (true/false) ???
-* IsAccDecOnlyEdge: (true/false) ???
-* IsCurtainMove: (true/false) ???
-* IsEmitXLink: (true/false) ???
-* RailModelVibrateType: (number) ???
-* RailSpeedType: (number) ???
-* RailYAmplitudeSpeedType: (number) ???
+| Property                 | Type    | Default | Function |
+|--------------------------|---------|---------|----------|
+| AccelLengthType          | string  | None    | ???      |
+| Amplitude                | float   | 0       | ???      |
+| CameraQuakeDirType       | integer | 0       | ???      |
+| CameraVibrationStrength  | integer | 2       | ???      |
+| DecelLengthType          | string  | None    | ???      |
+| GravityType              | integer | 1       | ???      |
+| HasRailMoveArriveAction  | boolean | false   | ???      |
+| HasRailMovePreMoveAction | boolean | false   | ???      |
+| IsAccDecOnlyEdge         | boolean | false   | ???      |
+| IsCurtainMove            | boolean | false   | ???      |
+| IsEmitXLink              | boolean | false   | ???      |
+| RailModelVibrateType     | integer | 1       | ???      |
+| RailSpeedType            | integer | 0       | ???      |
+| RailYAmplitudeSpeedType  | integer | 0       | ???      |
