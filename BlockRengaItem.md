@@ -5,12 +5,13 @@ Brick Block with Item
 Gives an item when hit.
 
 # Dynamic Properties
-|Property                   |Type   |Function|
-|---------------------------|-------|--------|
-|ChildActorSelectName       |[Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/Item-Names) |Item    |
-|ChildCreateAwaFlowerMoveDir|integer|???     |
-|DirCheckFrame              |integer|???     |
-|InitItemMoveDir            |integer|???     |
-|IsHiddenEffect             |boolean|???     |
-|IsNoScatter                |boolean|???     |
-|IsSetSignal                |boolean|???     |
+| Property                    | Type                                                                               | Default | Function |
+|-----------------------------|------------------------------------------------------------------------------------|---------|----------|
+| ChildActorSelectName        | [Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/Item-Names) | None    | Item     |
+| ChildCreateAwaFlowerMoveDir | integer                                                                            | 0       | ???      |
+| DirCheckFrame               | integer                                                                            | 3       | ???      |
+| InitItemMoveDir             | integer                                                                            | 0       | ???      |
+| IsHiddenEffect              | boolean                                                                            | false   | ???      |
+| IsNoScatter                 | boolean                                                                            | false   | ???      |
+| IsSetSignal                 | boolean                                                                            | false   | ???      |
+
