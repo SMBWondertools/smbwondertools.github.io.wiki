@@ -7,7 +7,7 @@ Gives an item when hit.
 # Dynamic Properties
 |Property                   |Type   |Function|
 |---------------------------|-------|--------|
-|ChildActorSelectName       |[Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ItemNames) |Item    |
+|ChildActorSelectName       |[Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/Item-Names) |Item    |
 |ChildCreateAwaFlowerMoveDir|integer|???     |
 |DirCheckFrame              |integer|???     |
 |InitItemMoveDir            |integer|???     |
