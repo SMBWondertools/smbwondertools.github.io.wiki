@@ -1,4 +1,4 @@
-|Label                |String                                            |
+|Course File          |English Name                                      |
 |---------------------|--------------------------------------------------|
 |Course001            |Welcome to the Flower Kingdom!                   |
 |Course002            |Piranha Plants on Parade                         |
