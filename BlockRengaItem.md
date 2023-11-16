@@ -5,4 +5,12 @@ Brick Block with Item
 Gives an item when hit.
 
 # Dynamic Properties
-Uses the same dynamic properties as [BlockHatena](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/BlockHatena)
+|Property                   |Type   |Function|
+|---------------------------|-------|--------|
+|ChildActorSelectName       |[Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/Item-Names) |Item    |
+|ChildCreateAwaFlowerMoveDir|integer|???     |
+|DirCheckFrame              |integer|???     |
+|InitItemMoveDir            |integer|???     |
+|IsHiddenEffect             |boolean|???     |
+|IsNoScatter                |boolean|???     |
+|IsSetSignal                |boolean|???     |
