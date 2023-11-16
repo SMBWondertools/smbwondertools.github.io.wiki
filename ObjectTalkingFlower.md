@@ -4,12 +4,14 @@ Talking Flower
 
 
 # Dynamic Values
-* AfterReactionEmotion: (number) ???
-* [ColorIdx](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower#Emotions): (number)
-* DefaultEmotion: (number) ???
-* IsOnGravity: (true/false) Whether or not the flower is affected by gravity
-* MessageList: (string) The message list the flower uses
-* SlideAnmRefernceSpeed: (number) ???
+| Property                                                                                                 | Type    | Default | Function |
+|----------------------------------------------------------------------------------------------------------|---------|---------|----------|
+| AfterReactionEmotion                                                                                     | integer | 0       | ???      |
+| [ColorIdx](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ObjectTalkingFlower#Emotions) | integer | -1      | ???      |
+| DefaultEmotion                                                                                           | integer | 1       | ???      |
+| IsOnGravity                                                                                              | boolean | false   | ???      |
+| MessageList                                                                                              | string  | TL005   | ???      |
+| SlideAnmReferneceSpeed                                                                                   | float   | 2.6     | ???      |
 
 # Emotions
 * 0 = Idle
