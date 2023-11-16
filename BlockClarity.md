@@ -4,7 +4,7 @@ Hidden ? Block
 
 |Property                   |Type   |Function|
 |---------------------------|-------|--------|
-|ChildActorSelectName       |string |Item    |
+|ChildActorSelectName       |[Item](https://github.com/SMBWondertools/smbwondertools.github.io/wiki/ItemNames) |Item    |
 |ChildCreateAwaFlowerMoveDir|integer|???     |
 |DirCheckFrame              |integer|???     |
 |InitItemMoveDir            |integer|???     |
