@@ -2,11 +2,12 @@ Race Block
 
 ![Race Block](https://github.com/SMBWondertools/smbwondertools.github.io/blob/main/wiki/icon/ObjectBlockRaceStart.png)
 
-Race block for multiplayer.
+Race block for multiplayer and Wiggler races.
 
 # Dynamic Properties
-
-* IsHanachanRace (true/false) ???
-* IsStartPlayerNoMove (true/false) ???
-* IsWonderNoneRaceStart (true/false) ???
-* RaceBlockUiDirType (number) ???
+| Property              | Type    | Default | Function                                      |
+|-----------------------|---------|---------|-----------------------------------------------|
+| IsHanachanRace        | boolean | false   | Defines if the block is a Wiggler race or not |
+| IsStartPlayerNoMove   | boolean | false   | ???                                           |
+| IsWonderNoneRaceStart | boolean | false   | ???                                           |
+| RaceBlockUiDirType    | integer | 0       | ???                                           |
